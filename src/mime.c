@@ -2,7 +2,7 @@
 #include <strings.h> 
 #include "mime.h"
 
-// Tabla estática con los tipos requeridos exactamente por el enunciado y extras seguros
+// Tabla estática 
 static const mime_mapping_t mime_mappings[] = {
     { ".html", "text/html" },    
     { ".htm",  "text/html" },
